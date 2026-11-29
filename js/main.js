@@ -387,7 +387,7 @@ function modalTouchend(event) {
 async function emailFormSubmit(e) {
   e.preventDefault()
 
-  const endpoint = "https://5bifdqvhuf.execute-api.us-east-2.amazonaws.com/default/emailListAdd"
+  const endpoint = "/api/mailing-list"  // Cloudflare Worker evandors-mailing-list (was AWS Lambda emailListAdd)
 
   const inputEl = d3.select(e.target).select("input#email")
   const email = inputEl.property("value")
