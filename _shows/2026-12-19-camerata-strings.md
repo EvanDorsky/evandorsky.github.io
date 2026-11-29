@@ -7,7 +7,7 @@ address: "152 W 66th St, New York, NY"
 ensemble: "Camerata Notturna"
 role: "Viola"
 feature: false
-rep: "Bach, Tchaikovsky"
+rep: "Bach, Tchaikovsky, and Romero with Ricardo Ferro and Orion Weiss"
 link: "https://camerata-notturna.org/concerts/dec26/"
 tickets: true
 recordings: []
