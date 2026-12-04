@@ -877,6 +877,8 @@ footer {
 }
 
 .collection-post-preview-vert {
+  $strip-overhang: 1.5rem;
+
   position: relative;
 
   display: flex;
@@ -891,12 +893,12 @@ footer {
   }
 
   @media (pointer: coarse) and (hover: none) {
-    max-width: 90%;
+    margin-right: $strip-overhang;
   }
 
   .metadata-strip {
     position: absolute;
-    right: -1.5rem;
+    right: -$strip-overhang;
 
     writing-mode: vertical-rl;
     text-align: right;
